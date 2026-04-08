@@ -1,0 +1,14 @@
+{
+  "name": "Charlie",
+  "age": 24,
+  "attributes": [
+    "programmer",
+    "Computer Scientiest"
+  ],
+  "school": {
+    "name": "Purdue",
+    "entry": null,
+    "index": 12,
+    "floatValue": -12.4
+  }
+}
